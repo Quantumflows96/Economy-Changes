@@ -24,7 +24,7 @@ Shop.Items["Base.PDADetector_60"] = {
 
 -- Pistols
 
-Shop.Items["Base.Beretta92inox_60"] = {
+Shop.Items["Base.Beretta92Inox"] = {
 	tab = Tab.Ashot_Weaponry, price = 4600,
 } -- Beretta 92 Inox
 
@@ -216,4 +216,5 @@ Shop.Items["farming.HandShovel_60"] = {
 
 Shop.Items["Base.TinOpener_60"] = {
 	tab = Tab.Ashot_Other, price = 400,
+
 }
